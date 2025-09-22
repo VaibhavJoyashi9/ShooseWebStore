@@ -1,0 +1,484 @@
+* {
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.first {
+    height: 700px;
+    width: 100%;
+    overflow: hidden;
+    /* background:url("HomeBack.jpg");
+    background-size: cover;
+    background-position: center; */
+}
+
+.StyleBox {
+    height: 650px;
+    width: 650px;
+    border: 70px solid rgb(255, 134, 134);
+    margin: auto;
+    transform: translateY(30px);
+    border-radius: 50%;
+    box-sizing: border-box;
+    background: url("HomeBack.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.MainImg {
+    transform: translateY(-260px);
+    margin-left: -210px;
+    height: 900px;
+    animation: animate 1.5s alternate infinite;
+}
+
+@keyframes animate {
+    from {
+        transform: translateY(-280px);
+    }
+
+    to {
+        transform: translateY(-260px);
+    }
+}
+
+.MainHead {
+    text-align: center;
+    transform: translateY(-160px);
+    font-size: 120px;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: bold;
+    color: #fff;
+    text-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.2),
+        0 5px 10px rgba(0, 0, 0, 0.2),
+        0 10px 20px rgba(0, 0, 0, 0.15),
+        0 20px 40px rgba(0, 0, 0, 0.1);
+
+}
+
+.ShopNow {
+    transform: translateY(-213px);
+    margin-left: 45%;
+    width: 10%;
+    margin-top: 50px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: #fff;
+    -webkit-box-shadow: 3px 5px 30px -8px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 3px 5px 30px -8px rgba(0, 0, 0, 0.75);
+    box-shadow: 3px 5px 30px -8px rgba(0, 0, 0, 0.75);
+}
+
+.second {
+    height: 900px;
+}
+
+.tagLine {
+    text-align: center;
+    font-family: "Russo One", sans-serif;
+    font-weight: 400;
+    font-size: 100px;
+    font-style: normal;
+    transform: translateY(90px);
+}
+
+.tagLine2 {
+    text-align: center;
+    font-family: "Russo One", sans-serif;
+    font-weight: 400;
+    font-size: 60px;
+    font-style: normal;
+    transform: translateY(90px);
+}
+
+.ProductList {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    justify-content: space-evenly;
+    transform: translateY(140px);
+}
+
+.box {
+    height: 500px;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.ImgBox {
+    width: 100%;
+    height: 300px;
+}
+
+.saletag {
+    height: 40px;
+    width: 100px;
+    transform: translateY(-300px);
+    background-color: rgba(0, 0, 0, 0.6);
+    text-align: center;
+    font-size: 23px;
+    /* border: 1px solid black; */
+}
+
+.ShooseType {
+    text-align: center;
+    font-weight: bold;
+    font-family: poppnic, sans-serif;
+    color: rgba(0, 0, 0, 0.4);
+    font-size: 15px;
+}
+
+.ShooseName {
+    text-align: center;
+    font-weight: bold;
+    font-family: poppnic, sans-serif;
+    color: rgba(0, 0, 0, 0.9);
+    font-size: 23px;
+}
+
+.StarRate {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-left: -40px;
+    color: orangered;
+    transform: translateY(-10px);
+}
+
+.prize {
+    text-align: center;
+    font-family: poppnic, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    transform: translateY(5px);
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.third {
+    height: 400px;
+    width: 100%;
+}
+
+.special {
+    text-align: center;
+    font-family: "Russo One", sans-serif;
+    transform: translateY(10px);
+}
+
+.Services {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+
+}
+
+.Number {
+    color: rgba(0, 0, 0, 0.1);
+    font-size: 150px;
+    font-weight: bold;
+}
+
+.MainTitle1 {
+    font-size: 30px;
+    margin-top: -110px;
+    margin-left: 93px;
+    font-family: "Russo One", sans-serif;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.MainTitle2 {
+    font-size: 30px;
+    margin-top: -110px;
+    margin-left: 50px;
+    font-family: "Russo One", sans-serif;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.MainTitle3 {
+    font-size: 30px;
+    margin-top: -110px;
+    margin-left: 93px;
+    font-family: "Russo One", sans-serif;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.MainTitle4 {
+    font-size: 30px;
+    margin-top: -110px;
+    margin-left: 30px;
+    font-family: "Russo One", sans-serif;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.Para {
+    transform: translateY(60px);
+    font-family: "Nunito Sans", sans-serif;
+    color: rgba(0, 0, 0, 0.6);
+    margin-left: 20px;
+}
+
+.fourth {
+    height: 400px;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("back.jpeg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.TagOne {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    transform: translateY(100px);
+    color: #fff
+}
+
+.TagTwo {
+    text-align: center;
+    font-size: 70px;
+    font-weight: bold;
+    transform: translateY(100px);
+    color: #fff
+}
+
+.TagThree {
+    text-align: center;
+    font-size: 18px;
+    color: #fff;
+    transform: translateY(120px);
+}
+
+.fifth {
+    height: 150px;
+    width: 100%;
+}
+
+.stores {
+    text-align: center;
+    font-family: "Russo One", sans-serif;
+    transform: translateY(30px);
+}
+
+.ourstore {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    transform: translateY(50px);
+}
+
+
+/*  */
+.footer {
+    transform: translateY(50px);
+    height: 240px;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Twitter {
+    height: 30px;
+    width: 30px;
+}
+
+.FaceBook {
+    height: 30px;
+    width: 30px;
+}
+
+.Insta {
+    height: 33px;
+    width: 33px;
+}
+
+.YouTube {
+    height: 35px;
+    width: 35px;
+}
+.socialicon {
+    margin-left: -50px;
+    transform: translateY(-5px);
+}
+.Label
+{
+    font-family: poppnic,sans-serif;
+    font-size: 18px;
+    margin-left: 5px;
+}
+.InputField
+{
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid black;
+}
+.Submit
+{
+    border-radius: 20px;
+    padding: 10px;
+    width: 30%;
+    background-color: rgb(249, 146, 109);
+    color:#fff;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive code */
+@media screen and (max-width:800px) {
+    .StyleBox {
+        height: 600px;
+        width: 600px;
+        margin-left: -90px;
+    }
+
+    .MainImg {
+        height: 500px;
+        margin-left: -40px;
+        margin-top: 190px;
+    }
+
+    .MainHead {
+        font-size: 80px;
+        transform: translateY(-180px);
+    }
+
+    .ShopNow {
+        width: 40%;
+        margin-left: 110px;
+        margin-top: 30px;
+    }
+
+    .second {
+        height: 2260px;
+        width: 100%;
+    }
+
+    .tagLine {
+        font-size: 40px;
+        transform: translateY(20px);
+    }
+
+    .tagLine2 {
+        font-size: 30px;
+        transform: translateY(20px);
+    }
+
+    .ProductList {
+        flex-direction: column;
+        margin-left: 15px;
+        transform: translateY(40px);
+    }
+
+    .ProductList li {
+        margin-top: 20px;
+    }
+
+    .third {
+        height: 1130px;
+        width: 100%;
+    }
+
+    .Services {
+        flex-direction: column;
+    }
+
+    .fourth {
+        height: 300px;
+        width: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("back.jpeg");
+        background-size: cover;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+    }
+
+    .TagOne {
+        transform: translateY(70px);
+        font-size: 20px;
+        font-family: "Russo One", sans-serif;
+    }
+
+    .TagTwo {
+        transform: translateY(70px);
+        font-size: 30px;
+        font-family: "Russo One", sans-serif;
+    }
+
+    .TagThree {
+        font-size: 12px;
+        font-family: poppnic-sans-serif;
+        transform: translateY(80px);
+    }
+
+    .fifth {
+        height: 300px;
+        width: 100%;
+    }
+
+
+    .ResponsiveLogo1
+    {
+        margin-left: 10px;
+        height: 45px;
+    }
+    .ResponsiveLogo2 {
+        margin-left: 30px;
+        margin-top: 10px;
+        height: 45px;
+    }
+
+    .ResponsiveLogo3 {
+        margin-left: 35px;
+        margin-top: 10px;
+        height: 45px;
+    }
+
+    .ResponsiveLogo4 {
+        margin-top: 20px;
+        height: 45px;
+        margin-left: 10px;
+    }
+
+    .ourstore {
+        flex-direction: column;
+        margin-left: 20%;
+    }
+    .footer
+    {
+        height: 790px;
+        flex-direction: column;
+    }
+    .Social
+    {
+        margin-left: 30px;
+    }
+}
